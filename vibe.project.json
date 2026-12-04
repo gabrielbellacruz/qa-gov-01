@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "QA Governanca",
+    "slug": "qa-gov-01",
+    "area": "e2e-backend"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "qa-gov-01-dev",
+    "staging": "qa-gov-01-stg",
+    "prod": "qa-gov-01"
   },
   "style": {
     "theme": "databricks",
